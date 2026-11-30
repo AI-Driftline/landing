@@ -37,12 +37,11 @@
     <p class="updated">176 models · read from Microsoft 26 November 2026, checked every 6 hours</p>
     <p class="answer">Azure (Azure OpenAI and Foundry Models) uses OpenAI's model names but sets its own retirement date for every model version, and it differs in both directions: o3 retires on Azure on 19 November 2026, three weeks before OpenAI's 11 December, while gpt-5 lasts on Azure until 9 February 2027. For calls through Azure, only Azure's dates apply. Source: <a href="https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule" rel="noopener">Microsoft model retirement schedule</a>.</p>
     <p>Check your code: <code>npx -y @aidriftline/driftline .</code> uses Azure's dates in files that call Azure, and reads the model version from Bicep and Terraform deployments.</p>
-    <h2>Retiring (55)</h2>
+    <h2>Retiring (54)</h2>
     <p class="dim">Deprecated or legacy versions, and any model within 90 days of its date.</p>
     <div class="table-scroll"><table class="list">
       <thead><tr><th scope="col">Model</th><th scope="col">Maker</th><th scope="col">Next date</th><th scope="col">Versions</th><th scope="col">OpenAI's API</th></tr></thead>
       <tbody>
-        <tr><td><a href="/models/azure/claude-sonnet-4-5/"><code>claude-sonnet-4-5</code></a></td><td>Anthropic</td><td>30 Nov 2026</td><td>1</td><td><span class="dim">—</span></td></tr>
         <tr><td><a href="/models/azure/deepseek-v4-flash-0731/"><code>deepseek-v4-flash-0731</code></a></td><td>DeepSeek</td><td>3 Dec 2026</td><td>1</td><td><span class="dim">—</span></td></tr>
         <tr><td><a href="/models/azure/mai-transcribe-2-streaming/"><code>mai-transcribe-2-streaming</code></a> <span class="dim">audio</span></td><td>Microsoft</td><td>4 Dec 2026</td><td>1</td><td><span class="dim">—</span></td></tr>
         <tr><td><a href="/models/azure/gpt-chat-latest/"><code>gpt-chat-latest</code></a></td><td>OpenAI</td><td>8 Dec 2026</td><td>5</td><td><span class="dim">—</span></td></tr>
@@ -183,10 +182,11 @@
         <tr><td><a href="/models/azure/gpt-6.1-sol/"><code>gpt-6.1-sol</code></a></td><td>OpenAI</td><td>11 Mar 2028</td><td>1</td><td><span class="dim">—</span></td></tr>
       </tbody>
     </table></div>
-    <h2>Already retired (44)</h2>
+    <h2>Already retired (45)</h2>
     <div class="table-scroll"><table class="list">
       <thead><tr><th scope="col">Model</th><th scope="col">Maker</th><th scope="col">Retired</th><th scope="col">Versions</th><th scope="col">OpenAI's API</th></tr></thead>
       <tbody>
+        <tr><td><a href="/models/azure/claude-sonnet-4-5/"><code>claude-sonnet-4-5</code></a></td><td>Anthropic</td><td>30 Nov 2026</td><td>1</td><td><span class="dim">—</span></td></tr>
         <tr><td><a href="/models/azure/mai-image-2.5-pro/"><code>mai-image-2.5-pro</code></a> <span class="dim">image</span></td><td>Microsoft</td><td>24 Nov 2026</td><td>1</td><td><span class="dim">—</span></td></tr>
         <tr><td><a href="/models/azure/mai-image-2.5-flash/"><code>mai-image-2.5-flash</code></a> <span class="dim">image</span></td><td>Microsoft</td><td>24 Nov 2026</td><td>1</td><td><span class="dim">—</span></td></tr>
         <tr><td><a href="/models/azure/mai-image-2.5/"><code>mai-image-2.5</code></a> <span class="dim">image</span></td><td>Microsoft</td><td>24 Nov 2026</td><td>1</td><td><span class="dim">—</span></td></tr>

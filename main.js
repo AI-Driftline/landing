@@ -18,16 +18,12 @@ const REGISTRY_URL = "https://raw.githubusercontent.com/AI-Driftline/driftline/m
 const WHO = { openai: "OpenAI", anthropic: "Anthropic", google: "Google" };
 
 // Backup copy, used until the live registry loads or if GitHub can't be reached.
-// Models with a fixed date and a replacement, from registry/models.json (checked 2026-11-28); written by tools/build.mjs.
+// Models with a fixed date and a replacement, from registry/models.json (checked 2026-11-29); written by tools/build.mjs.
 const SNAPSHOT = {
-  checked: "2026-11-28",
+  checked: "2026-11-29",
   count: 257,
   total: 657,
   models: [
-    { id: "gpt-3.5-turbo-instruct", provider: "openai", retires: "2026-09-28", replacement: "gpt-5.6-terra" },
-    { id: "babbage-002", provider: "openai", retires: "2026-09-28", replacement: "gpt-5.6-terra" },
-    { id: "davinci-002", provider: "openai", retires: "2026-09-28", replacement: "gpt-5.6-terra" },
-    { id: "gpt-3.5-turbo-1106", provider: "openai", retires: "2026-09-28", replacement: "gpt-5.6-terra" },
     { id: "gpt-3.5-turbo-0125", provider: "openai", retires: "2026-10-23", replacement: "gpt-5.6-terra" },
     { id: "gpt-3.5-turbo", provider: "openai", retires: "2026-10-23", replacement: "gpt-5.6-terra" },
     { id: "o4-mini", provider: "openai", retires: "2026-10-23", replacement: "gpt-5.6-terra" },
