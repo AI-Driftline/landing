@@ -6,7 +6,7 @@
   <atom:link href="https://aidriftline.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>When OpenAI, Anthropic and Google retire or re-route their models, from the official deprecation pages, checked daily.</description>
   <language>en</language>
-  <lastBuildDate>Sun, 29 Nov 2026 00:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 00:00:00 GMT</lastBuildDate>
   <ttl>360</ttl>
   <item>
     <title>Anthropic retires claude-opus-4-5-20251101 on 22 Jan 2027</title>
@@ -161,16 +161,6 @@ Models: gpt-4.1-nano, gpt-4.1-nano-2025-04-14
 Replacement: gpt-5.6-luna
 Source: https://developers.openai.com/api/docs/deprecations
 Details: https://aidriftline.com/models/gpt-4.1-nano/
-Check your code: npx -y @aidriftline/driftline .</description>
-  </item>
-  <item>
-    <title>OpenAI retires gpt-5.4-cyber on 1 Oct 2026</title>
-    <link>https://aidriftline.com/models/gpt-5.4-cyber/</link>
-    <guid isPermaLink="false">driftline:openai|2026-10-01|exact||</guid>
-    <description>OpenAI shuts these models down on 1 October 2026. Calls to them fail after that.
-Models: gpt-5.4-cyber
-Source: https://developers.openai.com/api/docs/deprecations
-Details: https://aidriftline.com/models/gpt-5.4-cyber/
 Check your code: npx -y @aidriftline/driftline .</description>
   </item>
   <item>
