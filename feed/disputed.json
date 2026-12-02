@@ -1,1 +1,68 @@
-{}
+{
+ "gpt-5.3-codex": {
+  "since": "2026-12-02",
+  "provider": "openai",
+  "what": "replacement",
+  "page": "https://developers.openai.com/api/docs/deprecations"
+ },
+ "gpt-5.1": {
+  "since": "2026-12-02",
+  "provider": "openai",
+  "what": "replacement",
+  "page": "https://developers.openai.com/api/docs/deprecations"
+ },
+ "gpt-5.1-2025-11-13": {
+  "since": "2026-12-02",
+  "provider": "openai",
+  "what": "replacement",
+  "page": "https://developers.openai.com/api/docs/deprecations"
+ },
+ "gpt-5-2025-08-07": {
+  "since": "2026-12-02",
+  "provider": "openai",
+  "what": "replacement",
+  "page": "https://developers.openai.com/api/docs/deprecations"
+ },
+ "gpt-5": {
+  "since": "2026-12-02",
+  "provider": "openai",
+  "what": "replacement",
+  "page": "https://developers.openai.com/api/docs/deprecations"
+ },
+ "gpt-5-pro-2025-10-06": {
+  "since": "2026-12-02",
+  "provider": "openai",
+  "what": "replacement",
+  "page": "https://developers.openai.com/api/docs/deprecations"
+ },
+ "gpt-5-pro": {
+  "since": "2026-12-02",
+  "provider": "openai",
+  "what": "replacement",
+  "page": "https://developers.openai.com/api/docs/deprecations"
+ },
+ "o3-2025-04-16": {
+  "since": "2026-12-02",
+  "provider": "openai",
+  "what": "replacement",
+  "page": "https://developers.openai.com/api/docs/deprecations"
+ },
+ "o3": {
+  "since": "2026-12-02",
+  "provider": "openai",
+  "what": "replacement",
+  "page": "https://developers.openai.com/api/docs/deprecations"
+ },
+ "o3-pro-2025-06-10": {
+  "since": "2026-12-02",
+  "provider": "openai",
+  "what": "replacement",
+  "page": "https://developers.openai.com/api/docs/deprecations"
+ },
+ "o3-pro": {
+  "since": "2026-12-02",
+  "provider": "openai",
+  "what": "replacement",
+  "page": "https://developers.openai.com/api/docs/deprecations"
+ }
+}
