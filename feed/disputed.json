@@ -64,5 +64,11 @@
   "provider": "openai",
   "what": "replacement",
   "page": "https://developers.openai.com/api/docs/deprecations"
+ },
+ "gemini-2.5-flash-native-audio-preview-12-2025": {
+  "since": "2026-12-03",
+  "provider": "google",
+  "what": "replacement",
+  "page": "https://ai.google.dev/gemini-api/docs/deprecations"
  }
 }

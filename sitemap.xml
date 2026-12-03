@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://aidriftline.com/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://aidriftline.com/models/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://aidriftline.com/status/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://aidriftline.com/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://aidriftline.com/models/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://aidriftline.com/status/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://aidriftline.com/agents/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://aidriftline.com/blog/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://aidriftline.com/blog/anthropic-2027-01-22-claude-opus-4-5-retirement/</loc><lastmod>2026-12-01</lastmod></url>
@@ -198,7 +198,7 @@
   <url><loc>https://aidriftline.com/models/gpt-image-1-mini/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://aidriftline.com/models/gpt-image-1.5/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://aidriftline.com/models/gpt-image-1.5-2025-12-16/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://aidriftline.com/models/gemini-omni-1.1-flash/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://aidriftline.com/models/gemini-omni-1.1-flash/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://aidriftline.com/models/gpt-5/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://aidriftline.com/models/gpt-5-2025-08-07/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://aidriftline.com/models/gpt-5-mini/</loc><lastmod>2026-12-01</lastmod></url>
@@ -249,7 +249,7 @@
   <url><loc>https://aidriftline.com/models/gpt-4o-transcribe-diarize/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://aidriftline.com/models/whisper-1/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://aidriftline.com/models/gemini-2.5-flash-image/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://aidriftline.com/models/gemini-2.5-flash-native-audio-preview-12-2025/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://aidriftline.com/models/gemini-2.5-flash-native-audio-preview-12-2025/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://aidriftline.com/models/gpt-5.1/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://aidriftline.com/models/gpt-5.1-2025-11-13/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://aidriftline.com/models/gpt-5.3-codex/</loc><lastmod>2026-12-02</lastmod></url>
@@ -406,7 +406,7 @@
   <url><loc>https://aidriftline.com/models/vertex/text-embedding-004/</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://aidriftline.com/models/vertex/text-embedding-005/</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://aidriftline.com/models/vertex/text-multilingual-embedding-002/</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://aidriftline.com/models/azure/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://aidriftline.com/models/azure/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://aidriftline.com/models/azure/grok-3/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://aidriftline.com/models/azure/grok-3-mini/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://aidriftline.com/models/azure/grok-4-fast-non-reasoning/</loc><lastmod>2026-11-26</lastmod></url>
@@ -453,7 +453,7 @@
   <url><loc>https://aidriftline.com/models/azure/mai-image-2.5-flash/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://aidriftline.com/models/azure/mai-image-2.5-pro/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://aidriftline.com/models/azure/claude-sonnet-4-5/</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://aidriftline.com/models/azure/deepseek-v4-flash-0731/</loc><lastmod>2026-11-26</lastmod></url>
+  <url><loc>https://aidriftline.com/models/azure/deepseek-v4-flash-0731/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://aidriftline.com/models/azure/mai-transcribe-2-streaming/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://aidriftline.com/models/azure/ministral-3b/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://aidriftline.com/models/azure/mistral-medium-2505/</loc><lastmod>2026-11-26</lastmod></url>
@@ -693,8 +693,8 @@
   <url><loc>https://aidriftline.com/terms.html</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://aidriftline.com/privacy.html</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://aidriftline.com/refunds.html</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://aidriftline.com/llms.txt</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://aidriftline.com/llms-full.txt</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://aidriftline.com/models.json</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://aidriftline.com/llms.txt</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://aidriftline.com/llms-full.txt</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://aidriftline.com/models.json</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://aidriftline.com/facts.json</loc><lastmod>2026-12-01</lastmod></url>
 </urlset>

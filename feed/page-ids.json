@@ -261,6 +261,8 @@
   "gemini-4-argon",
   "gemini-4-carbon",
   "gemini-4-hydrogen",
+  "gemini-4-live",
+  "gemini-4-live-translate",
   "gemini-4-neon",
   "gemini-decision-1",
   "gemini-embedding-001",

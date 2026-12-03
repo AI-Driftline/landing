@@ -1,5 +1,10 @@
 [
  {
+  "at": "2026-12-03T08:07:54.116Z",
+  "id": "2128400820114764221",
+  "text": "From today, Google answers gemini-omni-1.1-flash requests with a newer model. No error, different answers."
+ },
+ {
   "at": "2026-12-01T03:02:37.001Z",
   "id": "2127599216897978508",
   "text": "Today OpenAI retires gpt-image-1-mini, gpt-image-1.5, chatgpt-image-latest and gpt-image-1.5-2025-12-16. Calls to them fail from now on."

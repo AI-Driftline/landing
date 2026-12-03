@@ -1,64 +1,64 @@
 {
- "at": "2026-12-02T03:25:57.813Z",
+ "at": "2026-12-03T08:07:46.410Z",
  "sources": {
   "bedrock": {
    "result": "ok",
    "differences": 0,
-   "at": "2026-12-02T03:25:55.607Z"
+   "at": "2026-12-03T08:07:42.990Z"
   },
   "vertex": {
    "result": "ok",
    "differences": 0,
-   "at": "2026-12-02T03:25:56.946Z"
+   "at": "2026-12-03T08:07:45.327Z"
   },
   "azure": {
    "result": "ok",
    "differences": 0,
-   "at": "2026-12-02T03:25:57.136Z"
+   "at": "2026-12-03T08:07:45.622Z"
   },
   "groq": {
    "result": "ok",
    "differences": 0,
-   "at": "2026-12-02T03:25:57.813Z"
+   "at": "2026-12-03T08:07:46.410Z"
   },
   "mistral": {
    "result": "ok",
    "differences": 0,
-   "at": "2026-12-02T03:25:57.813Z"
+   "at": "2026-12-03T08:07:46.410Z"
   },
   "xai": {
    "result": "differs",
    "differences": 9,
-   "at": "2026-12-02T03:25:57.813Z"
+   "at": "2026-12-03T08:07:46.410Z"
   },
   "cohere": {
    "result": "ok",
    "differences": 0,
-   "at": "2026-12-02T03:25:57.813Z"
+   "at": "2026-12-03T08:07:46.410Z"
   },
   "openai": {
    "result": "differs",
    "differences": 11,
-   "new": 4,
-   "at": "2026-12-02T03:25:55.273Z"
+   "new": 0,
+   "at": "2026-12-03T08:07:42.590Z"
   },
   "anthropic": {
    "result": "ok",
    "differences": 0,
    "new": 0,
-   "at": "2026-12-02T03:25:55.273Z"
+   "at": "2026-12-03T08:07:42.590Z"
   },
   "google": {
-   "result": "ok",
-   "differences": 0,
-   "new": 0,
-   "at": "2026-12-02T03:25:55.273Z"
+   "result": "differs",
+   "differences": 1,
+   "new": 2,
+   "at": "2026-12-03T08:07:42.590Z"
   },
   "deepseek": {
    "result": "ok",
    "differences": 0,
    "new": 0,
-   "at": "2026-12-02T03:25:55.273Z"
+   "at": "2026-12-03T08:07:42.590Z"
   }
  }
 }

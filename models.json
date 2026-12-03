@@ -2204,7 +2204,13 @@
       "retires": "2027-03-31",
       "qualifier": "earliest",
       "replacement": "gemini-3.8-live",
-      "kind": "audio"
+      "kind": "audio",
+      "under_review": {
+        "since": "2026-12-03",
+        "provider": "google",
+        "what": "replacement",
+        "page": "https://ai.google.dev/gemini-api/docs/deprecations"
+      }
     },
     {
       "id": "gemini-3.1-flash-tts-preview",
