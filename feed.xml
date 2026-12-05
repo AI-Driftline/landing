@@ -164,17 +164,6 @@ Details: https://aidriftline.com/models/gpt-4.1-nano/
 Check your code: npx -y @aidriftline/driftline .</description>
   </item>
   <item>
-    <title>Google may shut down antigravity-preview-05-2026 from 5 Oct 2026</title>
-    <link>https://aidriftline.com/models/antigravity-preview-05-2026/</link>
-    <guid isPermaLink="false">driftline:google|2026-10-05|earliest|antigravity-preview-09-2026|</guid>
-    <description>Google lists 5 October 2026 as the earliest shutdown date. The models can be switched off from that day on.
-Models: antigravity-preview-05-2026
-Replacement: antigravity-preview-09-2026
-Source: https://ai.google.dev/gemini-api/docs/deprecations
-Details: https://aidriftline.com/models/antigravity-preview-05-2026/
-Check your code: npx -y @aidriftline/driftline .</description>
-  </item>
-  <item>
     <title>Google may shut down gemini-omni-flash-preview, veo-3.1-fast-generate-preview and 2 more from 22 Oct 2026</title>
     <link>https://aidriftline.com/models/gemini-omni-flash-preview/</link>
     <guid isPermaLink="false">driftline:google|2026-10-22|earliest|gemini-omni-1.2-flash|</guid>
