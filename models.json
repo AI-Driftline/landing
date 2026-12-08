@@ -4842,7 +4842,7 @@
     "azure": {
       "name": "Azure",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-      "checked": "2026-11-26",
+      "checked": "2026-12-08",
       "models": [
         {
           "id": "claude-fable-5",
@@ -5238,11 +5238,11 @@
           "versions": [
             {
               "version": "1",
-              "lifecycle": "Preview",
-              "retires": "2027-01-23"
+              "lifecycle": "GA",
+              "retires": "2027-08-10"
             }
           ],
-          "retires": "2027-01-23"
+          "retires": "2027-08-10"
         },
         {
           "id": "cohere-embed-v5-pro",
@@ -5252,11 +5252,11 @@
           "versions": [
             {
               "version": "1",
-              "lifecycle": "Preview",
-              "retires": "2027-01-23"
+              "lifecycle": "GA",
+              "retires": "2027-08-10"
             }
           ],
-          "retires": "2027-01-23"
+          "retires": "2027-08-10"
         },
         {
           "id": "cohere-parse-v5",
@@ -5267,10 +5267,10 @@
             {
               "version": "1",
               "lifecycle": "Preview",
-              "retires": "2026-12-15"
+              "retires": "2027-01-15"
             }
           ],
-          "retires": "2026-12-15"
+          "retires": "2027-01-15"
         },
         {
           "id": "cohere-rerank-v3.5",
@@ -5327,11 +5327,11 @@
           "versions": [
             {
               "version": "1",
-              "lifecycle": "Preview",
-              "retires": "2027-02-12"
+              "lifecycle": "GA",
+              "retires": "2027-08-10"
             }
           ],
-          "retires": "2027-02-12"
+          "retires": "2027-08-10"
         },
         {
           "id": "cohere-rerank-v5-pro",
@@ -5341,11 +5341,11 @@
           "versions": [
             {
               "version": "1",
-              "lifecycle": "Preview",
-              "retires": "2027-02-12"
+              "lifecycle": "GA",
+              "retires": "2027-08-10"
             }
           ],
-          "retires": "2027-02-12"
+          "retires": "2027-08-10"
         },
         {
           "id": "deepseek-r1",
@@ -5472,10 +5472,10 @@
             {
               "version": "2026-07-31",
               "lifecycle": "Preview",
-              "retires": "2026-12-03"
+              "retires": "2027-03-06"
             }
           ],
-          "retires": "2026-12-03"
+          "retires": "2027-03-06"
         },
         {
           "id": "deepseek-v4-pro",
@@ -5514,10 +5514,10 @@
             {
               "version": "2026-09-10",
               "lifecycle": "Preview",
-              "retires": "2026-12-15"
+              "retires": "2027-03-06"
             }
           ],
-          "retires": "2026-12-15"
+          "retires": "2027-03-06"
         },
         {
           "id": "deepseek-v4.1-flash-1017",

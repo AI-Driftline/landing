@@ -1,5 +1,5 @@
 {
- "built": "2026-12-07T08:51:14.980Z",
+ "built": "2026-12-08T02:30:49.787Z",
  "summary": "3 of 11 sources need a look",
  "sources": [
   {
@@ -7,7 +7,7 @@
    "name": "OpenAI",
    "page": "https://developers.openai.com/api/docs/deprecations",
    "models": 163,
-   "last_read": "2026-12-07T08:51:11.048Z",
+   "last_read": "2026-12-08T02:30:45.419Z",
    "result": "11 differences, held as under review"
   },
   {
@@ -15,7 +15,7 @@
    "name": "Anthropic",
    "page": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
    "models": 37,
-   "last_read": "2026-12-07T08:51:11.048Z",
+   "last_read": "2026-12-08T02:30:45.419Z",
    "result": "ok"
   },
   {
@@ -23,7 +23,7 @@
    "name": "Google",
    "page": "https://ai.google.dev/gemini-api/docs/deprecations",
    "models": 57,
-   "last_read": "2026-12-07T08:51:11.048Z",
+   "last_read": "2026-12-08T02:30:45.419Z",
    "result": "1 difference, held as under review"
   },
   {
@@ -31,7 +31,7 @@
    "name": "Amazon Bedrock",
    "page": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
    "models": 57,
-   "last_read": "2026-12-07T08:51:11.499Z",
+   "last_read": "2026-12-08T02:30:45.737Z",
    "result": "ok"
   },
   {
@@ -39,7 +39,7 @@
    "name": "Vertex AI",
    "page": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/model-versions",
    "models": 65,
-   "last_read": "2026-12-07T08:51:13.014Z",
+   "last_read": "2026-12-08T02:30:48.138Z",
    "result": "ok"
   },
   {
@@ -47,7 +47,7 @@
    "name": "Azure",
    "page": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "models": 176,
-   "last_read": "2026-12-07T08:51:13.299Z",
+   "last_read": "2026-12-08T02:30:48.306Z",
    "result": "ok"
   },
   {
@@ -55,7 +55,7 @@
    "name": "Groq",
    "page": "https://console.groq.com/docs/deprecations",
    "models": 30,
-   "last_read": "2026-12-07T08:51:14.185Z",
+   "last_read": "2026-12-08T02:30:49.354Z",
    "result": "ok"
   },
   {
@@ -63,7 +63,7 @@
    "name": "Mistral AI",
    "page": "https://docs.mistral.ai/models",
    "models": 48,
-   "last_read": "2026-12-07T08:51:14.185Z",
+   "last_read": "2026-12-08T02:30:49.354Z",
    "result": "ok"
   },
   {
@@ -71,7 +71,7 @@
    "name": "xAI",
    "page": "https://docs.x.ai/developers/models",
    "models": 9,
-   "last_read": "2026-12-07T08:51:14.185Z",
+   "last_read": "2026-12-08T02:30:49.354Z",
    "result": "9 differences, held as under review"
   },
   {
@@ -79,7 +79,7 @@
    "name": "Cohere",
    "page": "https://docs.cohere.com/docs/deprecations",
    "models": 11,
-   "last_read": "2026-12-07T08:51:14.185Z",
+   "last_read": "2026-12-08T02:30:49.354Z",
    "result": "ok"
   },
   {
@@ -87,7 +87,7 @@
    "name": "DeepSeek",
    "page": "https://api-docs.deepseek.com/updates",
    "models": 4,
-   "last_read": "2026-12-07T08:51:11.048Z",
+   "last_read": "2026-12-08T02:30:45.419Z",
    "result": "ok"
   }
  ],
@@ -182,6 +182,20 @@
   }
  ],
  "recent_changes": [
+  {
+   "date": "2026-12-08T02:25:33Z",
+   "by": "Page script",
+   "summary": "Azure: 7 changes",
+   "details": [
+    "changed: cohere-embed-v5-fast (1 2027-01-23 → 1 2027-08-10)",
+    "changed: cohere-embed-v5-pro (1 2027-01-23 → 1 2027-08-10)",
+    "changed: cohere-parse-v5 (1 2026-12-15 → 1 2027-01-15)",
+    "changed: cohere-rerank-v5-fast (1 2027-02-12 → 1 2027-08-10)",
+    "changed: cohere-rerank-v5-pro (1 2027-02-12 → 1 2027-08-10)",
+    "changed: deepseek-v4-flash-0731 (2026-07-31 2026-12-03 → 2026-07-31 2027-03-06)",
+    "changed: deepseek-v4.1-flash (2026-09-10 2026-12-15 → 2026-09-10 2027-03-06)"
+   ]
+  },
   {
    "date": "2026-12-01T02:50:36Z",
    "by": "Page script",
@@ -342,12 +356,6 @@
    "date": "2026-11-12T22:12:37Z",
    "by": "AI check",
    "summary": "added ft-o4-mini-2025-04-16 (OpenAI, 2026-10-23)",
-   "details": []
-  },
-  {
-   "date": "2026-11-11T22:04:42Z",
-   "by": "AI check",
-   "summary": "whisper/transcribe replacements -> gpt-live-transcribe (5 entries)",
    "details": []
   }
  ],
