@@ -22,7 +22,7 @@ const WHO = { openai: "OpenAI", anthropic: "Anthropic", google: "Google" };
 const SNAPSHOT = {
   checked: "2026-11-30",
   count: 257,
-  total: 658,
+  total: 657,
   models: [
     { id: "gpt-3.5-turbo-0125", provider: "openai", retires: "2026-10-23", replacement: "gpt-5.6-terra" },
     { id: "gpt-3.5-turbo", provider: "openai", retires: "2026-10-23", replacement: "gpt-5.6-terra" },
