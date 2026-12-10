@@ -20,7 +20,7 @@
 <link rel="alternate" type="application/json" href="/models.json" title="Driftline model retirement registry">
 <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="AI model retirements (Driftline)">
 <link rel="stylesheet" href="/styles.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Azure OpenAI model retirement dates","description":"Retirement dates for 176 Azure OpenAI and Foundry models (OpenAI, Claude, Llama, Mistral, xAI, DeepSeek, Cohere and more), per model version, from Microsoft's own schedule. Azure's dates often differ from the model maker's.","url":"https://aidriftline.com/models/azure/","dateModified":"2026-12-08","creator":{"@type":"Organization","name":"Driftline","url":"https://aidriftline.com"},"distribution":[{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://aidriftline.com/models.json"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Azure OpenAI model retirement dates","description":"Retirement dates for 176 Azure OpenAI and Foundry models (OpenAI, Claude, Llama, Mistral, xAI, DeepSeek, Cohere and more), per model version, from Microsoft's own schedule. Azure's dates often differ from the model maker's.","url":"https://aidriftline.com/models/azure/","dateModified":"2026-12-10","creator":{"@type":"Organization","name":"Driftline","url":"https://aidriftline.com"},"distribution":[{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://aidriftline.com/models.json"}]}</script>
 </head>
 <body>
 <header class="nav scrolled">
@@ -34,7 +34,7 @@
     <p class="crumbs"><a href="/models/">Model retirement dates</a> / Azure</p>
     <span class="eyebrow">Microsoft Azure</span>
     <h1>Azure model retirement dates</h1>
-    <p class="updated">176 models · read from Microsoft 8 December 2026, checked every 6 hours</p>
+    <p class="updated">176 models · read from Microsoft 10 December 2026, checked every 6 hours</p>
     <p class="answer">Azure (Azure OpenAI and Foundry Models) uses OpenAI's model names but sets its own retirement date for every model version, and it differs in both directions: o3 retires on Azure on 19 November 2026, three weeks before OpenAI's 11 December, while gpt-5 lasts on Azure until 9 February 2027. For calls through Azure, only Azure's dates apply. Source: <a href="https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule" rel="noopener">Microsoft model retirement schedule</a>.</p>
     <p>Check your code: <code>npx -y @aidriftline/driftline .</code> uses Azure's dates in files that call Azure, and reads the model version from Bicep and Terraform deployments.</p>
     <h2>Retiring (51)</h2>
@@ -43,9 +43,6 @@
       <thead><tr><th scope="col">Model</th><th scope="col">Maker</th><th scope="col">Next date</th><th scope="col">Versions</th><th scope="col">OpenAI's API</th></tr></thead>
       <tbody>
         <tr><td><a href="/models/azure/deepseek-v4-pro-0813/"><code>deepseek-v4-pro-0813</code></a></td><td>DeepSeek</td><td>15 Dec 2026</td><td>1</td><td><span class="dim">—</span></td></tr>
-        <tr><td><a href="/models/azure/tts/"><code>tts</code></a> <span class="dim">audio</span></td><td>OpenAI</td><td>15 Dec 2026</td><td>1</td><td><span class="dim">—</span></td></tr>
-        <tr><td><a href="/models/azure/tts-hd/"><code>tts-hd</code></a> <span class="dim">audio</span></td><td>OpenAI</td><td>15 Dec 2026</td><td>1</td><td><span class="dim">—</span></td></tr>
-        <tr><td><a href="/models/azure/whisper/"><code>whisper</code></a> <span class="dim">audio</span></td><td>OpenAI</td><td>15 Dec 2026</td><td>1</td><td><span class="dim">—</span></td></tr>
         <tr><td><a href="/models/azure/flux-1.1-pro/"><code>flux-1.1-pro</code></a> <span class="dim">image</span></td><td>Black Forest Labs</td><td>5 Jan 2027</td><td>1</td><td><span class="dim">—</span></td></tr>
         <tr><td><a href="/models/azure/flux.1-kontext-pro/"><code>flux.1-kontext-pro</code></a> <span class="dim">image</span></td><td>Black Forest Labs</td><td>5 Jan 2027</td><td>1</td><td><span class="dim">—</span></td></tr>
         <tr><td><a href="/models/azure/gpt-chat-latest/"><code>gpt-chat-latest</code></a></td><td>OpenAI</td><td>12 Jan 2027</td><td>5</td><td><span class="dim">—</span></td></tr>
@@ -62,6 +59,8 @@
         <tr><td><a href="/models/azure/gpt-4o-mini-transcribe/"><code>gpt-4o-mini-transcribe</code></a> <span class="dim">audio</span></td><td>OpenAI</td><td>20 Jan 2027</td><td>2</td><td><a href="/models/gpt-4o-mini-transcribe-2025-03-20/"><code>gpt-4o-mini-transcribe-2025-03-20</code></a> <span class="dim">20 Jan 2027</span></td></tr>
         <tr><td><a href="/models/azure/gpt-4o-mini-tts/"><code>gpt-4o-mini-tts</code></a> <span class="dim">audio</span></td><td>OpenAI</td><td>20 Jan 2027</td><td>2</td><td><a href="/models/gpt-4o-mini-tts-2025-03-20/"><code>gpt-4o-mini-tts-2025-03-20</code></a> <span class="dim">6 Jan 2027</span></td></tr>
         <tr><td><a href="/models/azure/gpt-realtime-2/"><code>gpt-realtime-2</code></a> <span class="dim">audio</span></td><td>OpenAI</td><td>20 Jan 2027</td><td>1</td><td><span class="dim">—</span></td></tr>
+        <tr><td><a href="/models/azure/tts/"><code>tts</code></a> <span class="dim">audio</span></td><td>OpenAI</td><td>20 Jan 2027</td><td>1</td><td><span class="dim">—</span></td></tr>
+        <tr><td><a href="/models/azure/tts-hd/"><code>tts-hd</code></a> <span class="dim">audio</span></td><td>OpenAI</td><td>20 Jan 2027</td><td>1</td><td><span class="dim">—</span></td></tr>
         <tr><td><a href="/models/azure/kimi-k2.5/"><code>kimi-k2.5</code></a></td><td>Moonshot AI</td><td>26 Jan 2027</td><td>1</td><td><span class="dim">—</span></td></tr>
         <tr><td><a href="/models/azure/model-router/"><code>model-router</code></a></td><td>Microsoft</td><td>27 Jan 2027</td><td>3</td><td><span class="dim">—</span></td></tr>
         <tr><td><a href="/models/azure/claude-opus-4-6/"><code>claude-opus-4-6</code></a></td><td>Anthropic</td><td>2 Feb 2027</td><td>1</td><td><span class="dim">—</span></td></tr>
@@ -83,6 +82,7 @@
         <tr><td><a href="/models/azure/claude-haiku-4-5/"><code>claude-haiku-4-5</code></a></td><td>Anthropic</td><td>22 Feb 2027</td><td>2</td><td><span class="dim">—</span></td></tr>
         <tr><td><a href="/models/azure/claude-opus-4-5/"><code>claude-opus-4-5</code></a></td><td>Anthropic</td><td>22 Feb 2027</td><td>1</td><td><span class="dim">—</span></td></tr>
         <tr><td><a href="/models/azure/gpt-4o-transcribe/"><code>gpt-4o-transcribe</code></a> <span class="dim">audio</span></td><td>OpenAI</td><td>26 Feb 2027</td><td>1</td><td><a href="/models/gpt-4o-transcribe/"><code>gpt-4o-transcribe</code></a> <span class="dim">26 Feb 2027</span></td></tr>
+        <tr><td><a href="/models/azure/whisper/"><code>whisper</code></a> <span class="dim">audio</span></td><td>OpenAI</td><td>26 Feb 2027</td><td>1</td><td><span class="dim">—</span></td></tr>
         <tr><td><a href="/models/azure/gpt-audio/"><code>gpt-audio</code></a> <span class="dim">audio</span></td><td>OpenAI</td><td>2 Mar 2027</td><td>1</td><td><a href="/models/gpt-audio-2025-08-28/"><code>gpt-audio-2025-08-28</code></a> <span class="dim">20 Jan 2027</span></td></tr>
         <tr><td><a href="/models/azure/gpt-realtime/"><code>gpt-realtime</code></a> <span class="dim">audio</span></td><td>OpenAI</td><td>2 Mar 2027</td><td>1</td><td><a href="/models/gpt-realtime-2025-08-28/"><code>gpt-realtime-2025-08-28</code></a> <span class="dim">20 Jan 2027</span></td></tr>
         <tr><td><a href="/models/azure/mai-thinking-1/"><code>mai-thinking-1</code></a></td><td>Microsoft</td><td>2 Mar 2027</td><td>1</td><td><span class="dim">—</span></td></tr>

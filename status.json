@@ -1,5 +1,5 @@
 {
- "built": "2026-12-09T11:54:42.787Z",
+ "built": "2026-12-10T03:32:33.882Z",
  "summary": "3 of 11 sources need a look",
  "sources": [
   {
@@ -7,7 +7,7 @@
    "name": "OpenAI",
    "page": "https://developers.openai.com/api/docs/deprecations",
    "models": 163,
-   "last_read": "2026-12-09T11:54:37.936Z",
+   "last_read": "2026-12-10T03:32:27.897Z",
    "result": "11 differences, held as under review"
   },
   {
@@ -15,7 +15,7 @@
    "name": "Anthropic",
    "page": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
    "models": 37,
-   "last_read": "2026-12-09T11:54:37.936Z",
+   "last_read": "2026-12-10T03:32:27.897Z",
    "result": "ok"
   },
   {
@@ -23,7 +23,7 @@
    "name": "Google",
    "page": "https://ai.google.dev/gemini-api/docs/deprecations",
    "models": 57,
-   "last_read": "2026-12-09T11:54:37.936Z",
+   "last_read": "2026-12-10T03:32:27.897Z",
    "result": "1 difference, held as under review"
   },
   {
@@ -31,7 +31,7 @@
    "name": "Amazon Bedrock",
    "page": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
    "models": 57,
-   "last_read": "2026-12-09T11:54:38.315Z",
+   "last_read": "2026-12-10T03:32:28.413Z",
    "result": "ok"
   },
   {
@@ -39,7 +39,7 @@
    "name": "Vertex AI",
    "page": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/model-versions",
    "models": 64,
-   "last_read": "2026-12-09T11:54:40.287Z",
+   "last_read": "2026-12-10T03:32:31.667Z",
    "result": "ok"
   },
   {
@@ -47,7 +47,7 @@
    "name": "Azure",
    "page": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "models": 176,
-   "last_read": "2026-12-09T11:54:40.604Z",
+   "last_read": "2026-12-10T03:32:31.924Z",
    "result": "ok"
   },
   {
@@ -55,7 +55,7 @@
    "name": "Groq",
    "page": "https://console.groq.com/docs/deprecations",
    "models": 30,
-   "last_read": "2026-12-09T11:54:42.054Z",
+   "last_read": "2026-12-10T03:32:33.132Z",
    "result": "ok"
   },
   {
@@ -63,7 +63,7 @@
    "name": "Mistral AI",
    "page": "https://docs.mistral.ai/models",
    "models": 49,
-   "last_read": "2026-12-09T11:54:42.054Z",
+   "last_read": "2026-12-10T03:32:33.132Z",
    "result": "ok"
   },
   {
@@ -71,7 +71,7 @@
    "name": "xAI",
    "page": "https://docs.x.ai/developers/models",
    "models": 9,
-   "last_read": "2026-12-09T11:54:42.054Z",
+   "last_read": "2026-12-10T03:32:33.132Z",
    "result": "9 differences, held as under review"
   },
   {
@@ -79,7 +79,7 @@
    "name": "Cohere",
    "page": "https://docs.cohere.com/docs/deprecations",
    "models": 11,
-   "last_read": "2026-12-09T11:54:42.054Z",
+   "last_read": "2026-12-10T03:32:33.132Z",
    "result": "ok"
   },
   {
@@ -87,7 +87,7 @@
    "name": "DeepSeek",
    "page": "https://api-docs.deepseek.com/updates",
    "models": 4,
-   "last_read": "2026-12-09T11:54:37.936Z",
+   "last_read": "2026-12-10T03:32:27.897Z",
    "result": "ok"
   }
  ],
@@ -182,6 +182,22 @@
   }
  ],
  "recent_changes": [
+  {
+   "date": "2026-12-10T03:26:53Z",
+   "by": "Page script",
+   "summary": "Azure: 9 changes",
+   "details": [
+    "changed: gpt-audio (2025-08-28 2027-03-02 → 2025-08-28 2027-03-02)",
+    "changed: gpt-audio-mini (2025-10-06 2027-04-06, 2025-12-15 2027-06-15 → 2025-10-06 2027-04-06, 2025-12-15 2027-06-15)",
+    "changed: gpt-live-1 (2026-09-10 2027-09-10 → 2026-09-10 2027-09-10)",
+    "changed: gpt-realtime (2025-08-28 2027-03-02 → 2025-08-28 2027-03-02)",
+    "changed: gpt-realtime-1.5 (2026-02-23 2027-08-24 → 2026-02-23 2027-08-24)",
+    "changed: gpt-realtime-mini (2025-10-06 2027-04-06, 2025-12-15 2027-06-15 → 2025-10-06 2027-04-06, 2025-12-15 2027-06-15)",
+    "changed: tts (001 2026-12-15 → 001 2027-01-20)",
+    "changed: tts-hd (001 2026-12-15 → 001 2027-01-20)",
+    "changed: whisper (001 2026-12-15 → 001 2027-02-26)"
+   ]
+  },
   {
    "date": "2026-12-09T11:48:58Z",
    "by": "Page script",
@@ -354,12 +370,6 @@
    "date": "2026-11-17T18:56:14+09:00",
    "by": "Maintainer",
    "summary": "Registry: notes on Gemini 2.5 Pro and Flash (access already limited)",
-   "details": []
-  },
-  {
-   "date": "2026-11-14T07:08:41+09:00",
-   "by": "Maintainer",
-   "summary": "Google moved TTS previews to 2026-12-18 and native-audio preview to 2027-03-31",
    "details": []
   }
  ],
