@@ -71,7 +71,13 @@
       "qualifier": "exact",
       "replacement": "gemini-omni-1.2-flash",
       "kind": "video",
-      "routes": true
+      "routes": true,
+      "under_review": {
+        "since": "2026-12-10",
+        "provider": "google",
+        "what": "date",
+        "page": "https://ai.google.dev/gemini-api/docs/deprecations"
+      }
     },
     {
       "id": "gemini-embedding-2-preview",

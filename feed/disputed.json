@@ -1,4 +1,10 @@
 {
+ "gemini-omni-1.1-flash": {
+  "since": "2026-12-10",
+  "provider": "google",
+  "what": "date",
+  "page": "https://ai.google.dev/gemini-api/docs/deprecations"
+ },
  "gpt-5.3-codex": {
   "since": "2026-12-02",
   "provider": "openai",
