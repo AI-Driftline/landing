@@ -35,6 +35,12 @@
    "at": "2026-12-04T21:08:08.985Z",
    "tweet": "2128959565232242819",
    "text": "Next fixed retirement: gpt-5-2025-08-07 on 11 Dec, 7 days from now.\n\nCheck whether it's in your code:\nnpx -y @aidriftline/driftline .\n\nAlerts by email, Slack or webhook: aidriftline.com/models/gpt-5-2025-08-07/"
+  },
+  {
+   "id": "status-page",
+   "at": "2026-12-11T15:40:59.227Z",
+   "tweet": "2131413946972217372",
+   "text": "Where do Driftline's retirement dates come from? From the providers' own pages, checked every 6 hours.\n\nEvery source and when it was last read, in public: aidriftline.com/status/"
   }
  ],
  "blog": {

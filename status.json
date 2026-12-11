@@ -1,5 +1,5 @@
 {
- "built": "2026-12-10T23:25:30.574Z",
+ "built": "2026-12-11T15:40:54.558Z",
  "summary": "3 of 11 sources need a look",
  "sources": [
   {
@@ -7,7 +7,7 @@
    "name": "OpenAI",
    "page": "https://developers.openai.com/api/docs/deprecations",
    "models": 163,
-   "last_read": "2026-12-10T23:25:25.258Z",
+   "last_read": "2026-12-11T15:40:47.340Z",
    "result": "11 differences, held as under review"
   },
   {
@@ -15,7 +15,7 @@
    "name": "Anthropic",
    "page": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
    "models": 37,
-   "last_read": "2026-12-10T23:25:25.258Z",
+   "last_read": "2026-12-11T15:40:47.340Z",
    "result": "ok"
   },
   {
@@ -23,7 +23,7 @@
    "name": "Google",
    "page": "https://ai.google.dev/gemini-api/docs/deprecations",
    "models": 57,
-   "last_read": "2026-12-10T23:25:25.258Z",
+   "last_read": "2026-12-11T15:40:47.340Z",
    "result": "2 differences, held as under review"
   },
   {
@@ -31,7 +31,7 @@
    "name": "Amazon Bedrock",
    "page": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
    "models": 57,
-   "last_read": "2026-12-10T23:25:25.916Z",
+   "last_read": "2026-12-11T15:40:47.884Z",
    "result": "ok"
   },
   {
@@ -39,7 +39,7 @@
    "name": "Vertex AI",
    "page": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/model-versions",
    "models": 64,
-   "last_read": "2026-12-10T23:25:28.609Z",
+   "last_read": "2026-12-11T15:40:51.679Z",
    "result": "ok"
   },
   {
@@ -47,7 +47,7 @@
    "name": "Azure",
    "page": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "models": 176,
-   "last_read": "2026-12-10T23:25:28.948Z",
+   "last_read": "2026-12-11T15:40:52.077Z",
    "result": "ok"
   },
   {
@@ -55,7 +55,7 @@
    "name": "Groq",
    "page": "https://console.groq.com/docs/deprecations",
    "models": 30,
-   "last_read": "2026-12-10T23:25:29.971Z",
+   "last_read": "2026-12-11T15:40:54.073Z",
    "result": "ok"
   },
   {
@@ -63,7 +63,7 @@
    "name": "Mistral AI",
    "page": "https://docs.mistral.ai/models",
    "models": 49,
-   "last_read": "2026-12-10T23:25:29.971Z",
+   "last_read": "2026-12-11T15:40:54.073Z",
    "result": "ok"
   },
   {
@@ -71,7 +71,7 @@
    "name": "xAI",
    "page": "https://docs.x.ai/developers/models",
    "models": 9,
-   "last_read": "2026-12-10T23:25:29.971Z",
+   "last_read": "2026-12-11T15:40:54.073Z",
    "result": "9 differences, held as under review"
   },
   {
@@ -79,7 +79,7 @@
    "name": "Cohere",
    "page": "https://docs.cohere.com/docs/deprecations",
    "models": 11,
-   "last_read": "2026-12-10T23:25:29.971Z",
+   "last_read": "2026-12-11T15:40:54.073Z",
    "result": "ok"
   },
   {
@@ -87,7 +87,7 @@
    "name": "DeepSeek",
    "page": "https://api-docs.deepseek.com/updates",
    "models": 4,
-   "last_read": "2026-12-10T23:25:25.258Z",
+   "last_read": "2026-12-11T15:40:47.340Z",
    "result": "ok"
   }
  ],

@@ -84,25 +84,6 @@
     <p>Change the model name, deploy the change well before 11 December, and watch your error logs for the first days. If you use <code>gpt-5-pro</code> or <code>o3-pro</code>, remember to set <code>reasoning.mode: pro</code> on gpt-6.1-sol (OpenAI: in the Responses API), otherwise you get the standard mode.</p>
     <p>The replacement models will retire too one day. The free <a href="/#install">Driftline GitHub Action</a> checks every pull request for model IDs that are retired or retire within 90 days, and points to the exact line. If you would rather get an email:</p>
 
-    <h2 id="alert">Get an email before gpt-5 retires</h2>
-    <form class="alert-form" method="post" action="https://driftline-api.aidriftline.workers.dev/subscribe">
-      <input type="hidden" name="model" value="gpt-5">
-      <input type="email" name="email" required maxlength="200" placeholder="you@company.com" aria-label="Your email address">
-      <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <button class="btn small" type="submit">Email me</button>
-    </form>
-    <p class="alert-msg" role="status" hidden></p>
-    <p class="note">One email 30 days before, one 7 days before and one on the day, plus a note if OpenAI changes the date. Nothing else. One-click unsubscribe.</p>
-    <details class="hook">
-      <summary>Or post the alerts to Slack, Discord or a webhook</summary>
-      <form class="alert-form" method="post" action="https://driftline-api.aidriftline.workers.dev/subscribe">
-        <input type="hidden" name="model" value="gpt-5">
-        <input type="url" name="webhook" required maxlength="500" placeholder="https://hooks.slack.com/services/…" aria-label="Webhook URL">
-        <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <button class="btn small" type="submit">Post them there</button>
-      </form>
-      <p class="note">Slack: add an <a href="https://api.slack.com/messaging/webhooks" rel="noopener">incoming webhook</a> to your channel and paste its URL. Discord: channel settings → Integrations → Webhooks. Any other https URL gets the alert as JSON. A test message is posted right away; every message has a link to stop them.</p>
-    </details>
 
     <h2>Questions</h2>
     <h3>Will calls to gpt-5 keep working after 11 December 2026?</h3>

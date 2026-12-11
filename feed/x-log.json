@@ -1,5 +1,10 @@
 [
  {
+  "at": "2026-12-11T15:40:59.155Z",
+  "id": "2131413945260953789",
+  "text": "Today OpenAI retires gpt-5-mini, gpt-5-nano, gpt-5-mini-2025-08-07 and gpt-5-nano-2025-08-07. Calls to them fail from now on."
+ },
+ {
   "at": "2026-12-04T08:07:16.277Z",
   "id": "2128763049255510411",
   "text": "In 7 days (11 Dec 2026), OpenAI retires gpt-5-mini, gpt-5-nano, gpt-5-mini-2025-08-07 and gpt-5-nano-2025-08-07."
