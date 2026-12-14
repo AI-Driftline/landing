@@ -41,6 +41,12 @@
    "at": "2026-12-11T15:40:59.227Z",
    "tweet": "2131413946972217372",
    "text": "Where do Driftline's retirement dates come from? From the providers' own pages, checked every 6 hours.\n\nEvery source and when it was last read, in public: aidriftline.com/status/"
+  },
+  {
+   "id": "mcp-agents",
+   "at": "2026-12-14T14:49:26.868Z",
+   "tweet": "2132488140363301019",
+   "text": "Coding agents write model IDs from their training data, and many of those are already retired.\n\nDriftline's MCP server lets Claude Code, Cursor or Copilot check an ID before writing it:\nclaude mcp add driftline -- npx -y @aidriftline/driftline mcp"
   }
  ],
  "blog": {
