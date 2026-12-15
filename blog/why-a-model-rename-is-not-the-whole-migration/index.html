@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>When a new model name isn't enough: 6 changes to check before you switch</title>
+<meta name="description" content="Most AI model retirements are a rename. Some aren't: removed sampling parameters, a different API, re-embedding, voices, image input or fill-in-the-middle. What to check, with examples from OpenAI, Anthropic, Google, Groq and Mistral.">
+<meta name="theme-color" content="#0A0A0A">
+<link rel="canonical" href="https://aidriftline.com/blog/why-a-model-rename-is-not-the-whole-migration/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aidriftline.com/blog/why-a-model-rename-is-not-the-whole-migration/">
+<meta property="og:title" content="When a new model name isn't enough: 6 changes to check before you switch">
+<meta property="og:description" content="Most AI model retirements are a rename. Some aren't: removed sampling parameters, a different API, re-embedding, voices, image input or fill-in-the-middle. What to check, with examples from OpenAI, Anthropic, Google, Groq and Mistral.">
+<meta property="og:image" content="https://aidriftline.com/assets/driftline-social-preview-v3.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@aidriftline">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/favicon-180.png">
+<link rel="alternate" type="application/json" href="/models.json" title="Driftline model retirement registry">
+<link rel="alternate" type="application/rss+xml" href="/feed.xml" title="AI model retirements (Driftline)">
+<link rel="stylesheet" href="/styles.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"When a new model name isn't enough: 6 changes to check before you switch","description":"Most AI model retirements are a rename. Some aren't: removed sampling parameters, a different API, re-embedding, voices, image input or fill-in-the-middle. What to check, with examples from OpenAI, Anthropic, Google, Groq and Mistral.","datePublished":"2026-12-15","dateModified":"2026-12-15","author":{"@type":"Organization","name":"Driftline","url":"https://aidriftline.com"},"publisher":{"@type":"Organization","name":"Driftline","url":"https://aidriftline.com"},"mainEntityOfPage":"https://aidriftline.com/blog/why-a-model-rename-is-not-the-whole-migration/"}</script>
+</head>
+<body>
+<header class="nav scrolled">
+  <div class="wrap">
+    <a class="logo" href="/" aria-label="Driftline home"><svg viewBox="0 0 64 64" aria-hidden="true"><g transform="translate(-2 2)"><rect x="12" y="12" width="19" height="19" rx="3" fill="#FAFAFA"/><rect class="blip" x="39" y="6" width="19" height="19" rx="3" fill="#C6F432"/><rect x="12" y="33" width="19" height="19" rx="3" fill="#FAFAFA"/><rect x="33" y="33" width="19" height="19" rx="3" fill="#FAFAFA"/></g></svg>driftline</a>
+    <a class="btn small" href="/#install">Add the free Action <span class="arrow" aria-hidden="true">→</span></a>
+  </div>
+</header>
+<main class="doc">
+  <div class="wrap">
+    <p class="crumbs"><a href="/blog/">Blog</a></p>
+    <h1 class="post-h1">When a new model name isn't enough: 6 changes to check before you switch</h1>
+    <p class="updated">15 December 2026 · Driftline</p>
+    <p class="answer">When a provider retires a model, it names a replacement, and most of the time changing the model ID is the whole code change. Sometimes it isn't. The replacement may reject a parameter you send, live behind a different API call, or lack something the old model could do. These are the six kinds of change Driftline looks for, with real examples from the providers' own migration notes.</p>
+    <h2>1. Parameters the new model rejects</h2>
+    <p>Anthropic: Claude 4.7 and later accept only the default <code>temperature</code>, <code>top_p</code> and <code>top_k</code>. If your code sets them, remove them. Google: moving to Gemini 3 means removing <code>temperature</code>, <code>top_p</code>, <code>top_k</code>, <code>candidate_count</code> and prefilled model turns, replacing <code>thinking_budget</code> with <code>thinking_level</code>, and checking function calling.</p>
+    <h2>2. A different API or method</h2>
+    <p>OpenAI's old Completions endpoint (a plain prompt) doesn't serve the replacements of <code>davinci-002</code>, <code>babbage-002</code> or <code>gpt-3.5-turbo-instruct</code>: the call moves to the Responses API or Chat Completions. Google's older image models used <code>generate_images</code> or the <code>predict</code> call on Vertex AI; Gemini image models use <code>generateContent</code>, and images come back as content parts.</p>
+    <h2>3. Stored data that has to be redone</h2>
+    <p>Embeddings from different models can't be compared. Moving to a new embedding model means re-embedding your stored data and querying with that same model, and the vector size may differ too.</p>
+    <h2>4. Features the replacement doesn't have</h2>
+    <p>On Groq, Llama 4 Scout and Maverick are replaced by gpt-oss, which reads text only, so calls that send images need a different model. On Azure, Codestral's replacement is Mistral Large, and fill-in-the-middle (the code-completion mode editors use) works only on Codestral models.</p>
+    <h2>5. Inputs with different names</h2>
+    <p>Groq's PlayAI text-to-speech models keep the same speech endpoint, but the voice names are different: pick one of the new model's voices, or the call fails.</p>
+    <h2>6. Two replacements to choose from</h2>
+    <p>Sometimes the provider names two models and the right one depends on how you use it. OpenAI's transcription models are an example: one replacement for recorded files and another for live audio, with word timestamps, subtitles and translation working differently.</p>
+    <h2>Find out which kind you have</h2>
+    <p>Driftline's model pages show this under &quot;Moving to it&quot;, and the scan lists it per finding. The <code>fix</code> command renames only where a rename is the whole change and lists everything else with the reason:</p>
+    <pre class="cmd"><code>npx -y @aidriftline/driftline fix --dry-run</code></pre>
+    <p>Even a plain rename can change your app's answers. Before you switch, run the prompts your app really sends on both models: <a href="/#drift">Driftline Pro does that in CI</a> and puts the verdict in the <a href="/#pr">fix pull request</a>.</p>
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <a class="logo" href="/" aria-label="Driftline home"><svg viewBox="0 0 64 64" aria-hidden="true"><g transform="translate(-2 2)"><rect x="12" y="12" width="19" height="19" rx="3" fill="#FAFAFA"/><rect class="blip" x="39" y="6" width="19" height="19" rx="3" fill="#C6F432"/><rect x="12" y="33" width="19" height="19" rx="3" fill="#FAFAFA"/><rect x="33" y="33" width="19" height="19" rx="3" fill="#FAFAFA"/></g></svg>driftline</a>
+    <nav aria-label="Footer">
+      <a href="/models/">All retirement dates</a>
+      <a href="/status/">Data status</a>
+      <a href="/agents/">For AI agents</a>
+      <a href="/blog/">Blog</a>
+      <a href="https://github.com/AI-Driftline/driftline" rel="noopener">GitHub</a>
+      <a href="https://x.com/aidriftline" rel="noopener">X</a>
+      <a href="/feed.xml">RSS</a>
+      <a href="mailto:hello@aidriftline.com">hello@aidriftline.com</a>
+    </nav>
+    <div class="legal">
+      <span>© 2026 Driftline. Driftline is not affiliated with OpenAI, Anthropic or Google.</span>
+      <span><a href="/terms.html">Terms</a> · <a href="/privacy.html">Privacy</a> · <a href="/refunds.html">Refunds</a></span>
+    </div>
+  </div>
+</footer>
+<script src="/count.js" defer></script>
+</body>
+</html>

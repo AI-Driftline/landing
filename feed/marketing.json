@@ -50,6 +50,7 @@
   }
  ],
  "blog": {
-  "fix-retiring-ai-models-in-one-pull-request": "2026-11-17"
+  "fix-retiring-ai-models-in-one-pull-request": "2026-11-17",
+  "why-a-model-rename-is-not-the-whole-migration": "2026-12-15"
  }
 }
