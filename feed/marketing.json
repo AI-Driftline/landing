@@ -47,6 +47,12 @@
    "at": "2026-12-14T14:49:26.868Z",
    "tweet": "2132488140363301019",
    "text": "Coding agents write model IDs from their training data, and many of those are already retired.\n\nDriftline's MCP server lets Claude Code, Cursor or Copilot check an ID before writing it:\nclaude mcp add driftline -- npx -y @aidriftline/driftline mcp"
+  },
+  {
+   "id": "blog:why-a-model-rename-is-not-the-whole-migration",
+   "at": "2026-12-16T21:21:36.792Z",
+   "tweet": "2133311607774056702",
+   "text": "New on the blog: When a new model name isn't enough\naidriftline.com/blog/why-a-model-rename-is-not-the-whole-migration/"
   }
  ],
  "blog": {
