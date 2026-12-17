@@ -2225,7 +2225,13 @@
       "qualifier": "earliest",
       "replacement": "gemini-3.8-flash-tts",
       "replacement_alt": "gemini-3.8-flash-lite-tts",
-      "kind": "audio"
+      "kind": "audio",
+      "under_review": {
+        "since": "2026-12-17",
+        "provider": "google",
+        "what": "date",
+        "page": "https://ai.google.dev/gemini-api/docs/deprecations"
+      }
     },
     {
       "id": "gemini-2.5-flash-preview-tts",
@@ -2234,7 +2240,13 @@
       "qualifier": "earliest",
       "replacement": "gemini-3.8-flash-tts",
       "replacement_alt": "gemini-3.8-flash-lite-tts",
-      "kind": "audio"
+      "kind": "audio",
+      "under_review": {
+        "since": "2026-12-17",
+        "provider": "google",
+        "what": "date",
+        "page": "https://ai.google.dev/gemini-api/docs/deprecations"
+      }
     },
     {
       "id": "gemini-2.5-pro-preview-tts",
@@ -2243,7 +2255,13 @@
       "qualifier": "earliest",
       "replacement": "gemini-3.8-flash-tts",
       "replacement_alt": "gemini-3.8-flash-lite-tts",
-      "kind": "audio"
+      "kind": "audio",
+      "under_review": {
+        "since": "2026-12-17",
+        "provider": "google",
+        "what": "date",
+        "page": "https://ai.google.dev/gemini-api/docs/deprecations"
+      }
     },
     {
       "id": "gemini-embedding-001",
@@ -4839,7 +4857,7 @@
     "azure": {
       "name": "Azure",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "models": [
         {
           "id": "claude-fable-5",
@@ -6396,22 +6414,6 @@
           "replacement": "gpt-realtime-2.1"
         },
         {
-          "id": "gpt-realtime-1.5",
-          "name": "gpt-realtime-1.5",
-          "maker": "openai",
-          "kind": "audio",
-          "versions": [
-            {
-              "version": "2026-02-23",
-              "lifecycle": "GA",
-              "retires": "2027-08-24",
-              "replacement": "gpt-realtime-2.1"
-            }
-          ],
-          "retires": "2027-08-24",
-          "replacement": "gpt-realtime-2.1"
-        },
-        {
           "id": "gpt-realtime-2",
           "name": "gpt-realtime-2",
           "maker": "openai",
@@ -6426,34 +6428,6 @@
           ],
           "retires": "2027-01-20",
           "replacement": "gpt-realtime-2.1"
-        },
-        {
-          "id": "gpt-realtime-2.1",
-          "name": "gpt-realtime-2.1",
-          "maker": "openai",
-          "kind": "audio",
-          "versions": [
-            {
-              "version": "2026-07-07",
-              "lifecycle": "GA",
-              "retires": "2027-07-31"
-            }
-          ],
-          "retires": "2027-07-31"
-        },
-        {
-          "id": "gpt-realtime-2.1-mini",
-          "name": "gpt-realtime-2.1-mini",
-          "maker": "openai",
-          "kind": "audio",
-          "versions": [
-            {
-              "version": "2026-07-07",
-              "lifecycle": "GA",
-              "retires": "2027-07-31"
-            }
-          ],
-          "retires": "2027-07-31"
         },
         {
           "id": "gpt-realtime-mini",
