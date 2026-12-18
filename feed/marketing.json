@@ -53,6 +53,12 @@
    "at": "2026-12-16T21:21:36.792Z",
    "tweet": "2133311607774056702",
    "text": "New on the blog: When a new model name isn't enough\naidriftline.com/blog/why-a-model-rename-is-not-the-whole-migration/"
+  },
+  {
+   "id": "fix-cli",
+   "at": "2026-12-18T13:15:45.064Z",
+   "tweet": "2133914112430064105",
+   "text": "Swap retiring model IDs in one command:\nnpx @aidriftline/driftline fix --dry-run\n\nIt changes only lines where the new name is the whole change. The rest is listed with the reason: new parameters, a different API, or two possible replacements."
   }
  ],
  "blog": {
