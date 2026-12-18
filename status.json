@@ -1,5 +1,5 @@
 {
- "built": "2026-12-17T22:25:56.324Z",
+ "built": "2026-12-18T05:50:22.612Z",
  "summary": "4 of 11 sources need a look",
  "sources": [
   {
@@ -7,7 +7,7 @@
    "name": "OpenAI",
    "page": "https://developers.openai.com/api/docs/deprecations",
    "models": 163,
-   "last_read": "2026-12-17T22:25:50.790Z",
+   "last_read": "2026-12-18T05:50:18.466Z",
    "result": "11 differences, held as under review"
   },
   {
@@ -15,7 +15,7 @@
    "name": "Anthropic",
    "page": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
    "models": 37,
-   "last_read": "2026-12-17T22:25:50.790Z",
+   "last_read": "2026-12-18T05:50:18.466Z",
    "result": "ok"
   },
   {
@@ -23,7 +23,7 @@
    "name": "Google",
    "page": "https://ai.google.dev/gemini-api/docs/deprecations",
    "models": 57,
-   "last_read": "2026-12-17T22:25:50.790Z",
+   "last_read": "2026-12-18T05:50:18.466Z",
    "result": "5 differences, held as under review"
   },
   {
@@ -31,7 +31,7 @@
    "name": "Amazon Bedrock",
    "page": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
    "models": 57,
-   "last_read": "2026-12-17T22:25:51.173Z",
+   "last_read": "2026-12-18T05:50:18.771Z",
    "result": "16 differences, held as under review"
   },
   {
@@ -39,7 +39,7 @@
    "name": "Vertex AI",
    "page": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/model-versions",
    "models": 64,
-   "last_read": "2026-12-17T22:25:54.127Z",
+   "last_read": "2026-12-18T05:50:21.037Z",
    "result": "ok"
   },
   {
@@ -47,7 +47,7 @@
    "name": "Azure",
    "page": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "models": 172,
-   "last_read": "2026-12-17T22:25:54.511Z",
+   "last_read": "2026-12-18T05:50:21.443Z",
    "result": "ok"
   },
   {
@@ -55,7 +55,7 @@
    "name": "Groq",
    "page": "https://console.groq.com/docs/deprecations",
    "models": 30,
-   "last_read": "2026-12-17T22:25:55.593Z",
+   "last_read": "2026-12-18T05:50:22.176Z",
    "result": "ok"
   },
   {
@@ -63,7 +63,7 @@
    "name": "Mistral AI",
    "page": "https://docs.mistral.ai/models",
    "models": 49,
-   "last_read": "2026-12-17T22:25:55.593Z",
+   "last_read": "2026-12-18T05:50:22.176Z",
    "result": "ok"
   },
   {
@@ -71,7 +71,7 @@
    "name": "xAI",
    "page": "https://docs.x.ai/developers/models",
    "models": 9,
-   "last_read": "2026-12-17T22:25:55.593Z",
+   "last_read": "2026-12-18T05:50:22.176Z",
    "result": "9 differences, held as under review"
   },
   {
@@ -79,7 +79,7 @@
    "name": "Cohere",
    "page": "https://docs.cohere.com/docs/deprecations",
    "models": 11,
-   "last_read": "2026-12-17T22:25:55.593Z",
+   "last_read": "2026-12-18T05:50:22.176Z",
    "result": "ok"
   },
   {
@@ -87,7 +87,7 @@
    "name": "DeepSeek",
    "page": "https://api-docs.deepseek.com/updates",
    "models": 4,
-   "last_read": "2026-12-17T22:25:50.790Z",
+   "last_read": "2026-12-18T05:50:18.466Z",
    "result": "ok"
   }
  ],
@@ -210,6 +210,32 @@
   }
  ],
  "recent_changes": [
+  {
+   "date": "2026-12-18T05:42:49Z",
+   "by": "Page script",
+   "summary": "Bedrock: 16 changes at once;  not writing, needs a look:; Azure: 3 changes",
+   "details": [
+    "new: stability.sd3-5-large-v1:0 (EOL 2027-05-09)",
+    "new: stability.stable-conservative-upscale-v1:0 (EOL 2027-05-09)",
+    "new: stability.stable-creative-upscale-v1:0 (EOL 2027-05-09)",
+    "new: stability.stable-fast-upscale-v1:0 (EOL 2027-05-09)",
+    "new: stability.stable-image-control-sketch-v1:0 (EOL 2027-05-09)",
+    "new: stability.stable-image-control-structure-v1:0 (EOL 2027-05-09)",
+    "new: stability.stable-image-core-v1:1 (EOL 2027-05-09)",
+    "new: stability.stable-image-erase-object-v1:0 (EOL 2027-05-09)",
+    "new: stability.stable-image-inpaint-v1:0 (EOL 2027-05-09)",
+    "new: stability.stable-image-remove-background-v1:0 (EOL 2027-05-09)",
+    "new: stability.stable-image-search-recolor-v1:0 (EOL 2027-05-09)",
+    "new: stability.stable-image-search-replace-v1:0 (EOL 2027-05-09)",
+    "new: stability.stable-image-style-guide-v1:0 (EOL 2027-05-09)",
+    "new: stability.stable-image-ultra-v1:1 (EOL 2027-05-09)",
+    "new: stability.stable-outpaint-v1:0 (EOL 2027-05-09)",
+    "new: stability.stable-style-transfer-v1:0 (EOL 2027-05-09)",
+    "changed: gpt-image-1-mini (2025-10-06 2027-04-07 → 2025-10-06 2027-03-01)",
+    "changed: gpt-image-1.5 (2025-12-16 2027-06-16 → 2025-12-16 2027-03-01)",
+    "changed: gpt-image-2 (2026-04-21 2027-10-21 → 2026-04-21 2027-03-01)"
+   ]
+  },
   {
    "date": "2026-12-17T22:21:54Z",
    "by": "Page script",
@@ -444,12 +470,6 @@
    "details": [
     "new: anthropic.claude-opus-4-5-20251101-v1:0 (EOL 2027-05-23)"
    ]
-  },
-  {
-   "date": "2026-11-23T22:12:08Z",
-   "by": "AI check",
-   "summary": "claude-opus-4-5-20251101 now retires 2027-01-22 (exact, replacement claude-opus-5-5)",
-   "details": []
   }
  ],
  "url": "https://aidriftline.com/status/"
