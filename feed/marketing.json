@@ -59,6 +59,12 @@
    "at": "2026-12-18T13:15:45.064Z",
    "tweet": "2133914112430064105",
    "text": "Swap retiring model IDs in one command:\nnpx @aidriftline/driftline fix --dry-run\n\nIt changes only lines where the new name is the whole change. The rest is listed with the reason: new parameters, a different API, or two possible replacements."
+  },
+  {
+   "id": "platform-dates",
+   "at": "2026-12-21T16:03:37.069Z",
+   "tweet": "2135043520855720201",
+   "text": "The same Claude or Gemini model can retire on different dates at Anthropic, Bedrock, Vertex AI and Azure.\n\nDriftline reads how your code calls the model and uses that platform's own date, per region on Bedrock.\naidriftline.com/models/bedrock/"
   }
  ],
  "blog": {
