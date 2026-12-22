@@ -4857,7 +4857,7 @@
     "azure": {
       "name": "Azure",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-      "checked": "2026-12-19",
+      "checked": "2026-12-22",
       "models": [
         {
           "id": "claude-fable-5",
@@ -4886,34 +4886,6 @@
             }
           ],
           "retires": "2027-12-07"
-        },
-        {
-          "id": "claude-haiku-4-5",
-          "name": "claude-haiku-4-5",
-          "maker": "anthropic",
-          "kind": "text",
-          "versions": [
-            {
-              "version": "1",
-              "lifecycle": "GA",
-              "retires": "2027-02-22",
-              "replacement": "claude-haiku-5-5"
-            },
-            {
-              "version": "2",
-              "lifecycle": "GA",
-              "retires": "2027-02-22",
-              "replacement": "claude-haiku-5-5"
-            }
-          ],
-          "retires": "2027-02-22",
-          "replacement": "claude-haiku-5-5",
-          "migration": {
-            "change": "params",
-            "drop_in": false,
-            "note": "Claude 4.7 and later accept only the default temperature, top_p and top_k: if your code sets them, remove them.",
-            "guide": "https://platform.claude.com/docs/en/api/migration-2026-10-21"
-          }
         },
         {
           "id": "claude-mythos-5-1",
@@ -4989,20 +4961,6 @@
           }
         },
         {
-          "id": "claude-opus-4-6",
-          "name": "claude-opus-4-6",
-          "maker": "anthropic",
-          "kind": "text",
-          "versions": [
-            {
-              "version": "1",
-              "lifecycle": "GA",
-              "retires": "2027-02-02"
-            }
-          ],
-          "retires": "2027-02-02"
-        },
-        {
           "id": "claude-opus-4-7",
           "name": "claude-opus-4-7",
           "maker": "anthropic",
@@ -5055,20 +5013,6 @@
           "retires": "2027-07-08"
         },
         {
-          "id": "claude-opus-5-5-fast",
-          "name": "claude-opus-5-5-fast",
-          "maker": "anthropic",
-          "kind": "text",
-          "versions": [
-            {
-              "version": "2",
-              "lifecycle": "GA",
-              "retires": "2027-01-15"
-            }
-          ],
-          "retires": "2027-01-15"
-        },
-        {
           "id": "claude-sonnet-4-5",
           "name": "claude-sonnet-4-5",
           "maker": "anthropic",
@@ -5089,20 +5033,6 @@
             "note": "Claude 4.7 and later accept only the default temperature, top_p and top_k: if your code sets them, remove them.",
             "guide": "https://platform.claude.com/docs/en/api/migration-2026-10-21"
           }
-        },
-        {
-          "id": "claude-sonnet-4-6",
-          "name": "claude-sonnet-4-6",
-          "maker": "anthropic",
-          "kind": "text",
-          "versions": [
-            {
-              "version": "1",
-              "lifecycle": "GA",
-              "retires": "2027-02-10"
-            }
-          ],
-          "retires": "2027-02-10"
         },
         {
           "id": "claude-sonnet-5",
