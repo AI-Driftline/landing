@@ -164,17 +164,6 @@ Details: https://aidriftline.com/models/gpt-4.1-nano/
 Check your code: npx -y @aidriftline/driftline .</description>
   </item>
   <item>
-    <title>Google may shut down gemini-omni-flash-preview, veo-3.1-fast-generate-preview and 2 more from 22 Oct 2026</title>
-    <link>https://aidriftline.com/models/gemini-omni-flash-preview/</link>
-    <guid isPermaLink="false">driftline:google|2026-10-22|earliest|gemini-omni-1.2-flash|</guid>
-    <description>Google lists 22 October 2026 as the earliest shutdown date. The models can be switched off from that day on.
-Models: gemini-omni-flash-preview, veo-3.1-fast-generate-preview, veo-3.1-generate-preview, veo-3.1-lite-generate-preview
-Replacement: gemini-omni-1.2-flash
-Source: https://ai.google.dev/gemini-api/docs/deprecations
-Details: https://aidriftline.com/models/gemini-omni-flash-preview/
-Check your code: npx -y @aidriftline/driftline .</description>
-  </item>
-  <item>
     <title>Google may shut down deep-research-pro-preview-12-2025 from 23 Oct 2026</title>
     <link>https://aidriftline.com/models/deep-research-pro-preview-12-2025/</link>
     <guid isPermaLink="false">driftline:google|2026-10-23|earliest|deep-research-preview-04-2026|</guid>
