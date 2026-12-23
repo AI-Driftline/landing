@@ -128,64 +128,6 @@ Details: https://aidriftline.com/models/gpt-5-nano/
 Check your code: npx -y @aidriftline/driftline .</description>
   </item>
   <item>
-    <title>OpenAI retires ft-o4-mini-2025-04-16, gpt-3.5-turbo and 4 more on 23 Oct 2026</title>
-    <link>https://aidriftline.com/models/ft-o4-mini-2025-04-16/</link>
-    <guid isPermaLink="false">driftline:openai|2026-10-23|exact|gpt-5.6-terra|</guid>
-    <pubDate>Wed, 22 Apr 2026 00:00:00 GMT</pubDate>
-    <description>OpenAI shuts these models down on 23 October 2026. Calls to them fail after that.
-Models: ft-o4-mini-2025-04-16, gpt-3.5-turbo, gpt-3.5-turbo-0125, gpt-3.5-turbo-completions, o4-mini, o4-mini-2025-04-16
-Replacement: gpt-5.6-terra
-Source: https://developers.openai.com/api/docs/deprecations
-Details: https://aidriftline.com/models/ft-o4-mini-2025-04-16/
-Check your code: npx -y @aidriftline/driftline .</description>
-  </item>
-  <item>
-    <title>OpenAI retires gpt-4, gpt-4-0613 and 13 more on 23 Oct 2026</title>
-    <link>https://aidriftline.com/models/gpt-4/</link>
-    <guid isPermaLink="false">driftline:openai|2026-10-23|exact|gpt-5.6-sol|</guid>
-    <pubDate>Wed, 22 Apr 2026 00:00:00 GMT</pubDate>
-    <description>OpenAI shuts these models down on 23 October 2026. Calls to them fail after that.
-Models: gpt-4, gpt-4-0613, gpt-4-0613-completions, gpt-4-1106-preview, gpt-4-completions, gpt-4-turbo, gpt-4-turbo-2024-04-09, gpt-4-turbo-completions, gpt-4o-2024-05-13, o1, o1-2024-12-17, o1-pro, o1-pro-2025-03-19, o3-mini, o3-mini-2025-01-31
-Replacement: gpt-5.6-sol
-Source: https://developers.openai.com/api/docs/deprecations
-Details: https://aidriftline.com/models/gpt-4/
-Check your code: npx -y @aidriftline/driftline .</description>
-  </item>
-  <item>
-    <title>OpenAI retires gpt-4.1-nano, gpt-4.1-nano-2025-04-14 on 23 Oct 2026</title>
-    <link>https://aidriftline.com/models/gpt-4.1-nano/</link>
-    <guid isPermaLink="false">driftline:openai|2026-10-23|exact|gpt-5.6-luna|</guid>
-    <pubDate>Wed, 22 Apr 2026 00:00:00 GMT</pubDate>
-    <description>OpenAI shuts these models down on 23 October 2026. Calls to them fail after that.
-Models: gpt-4.1-nano, gpt-4.1-nano-2025-04-14
-Replacement: gpt-5.6-luna
-Source: https://developers.openai.com/api/docs/deprecations
-Details: https://aidriftline.com/models/gpt-4.1-nano/
-Check your code: npx -y @aidriftline/driftline .</description>
-  </item>
-  <item>
-    <title>Google may shut down deep-research-pro-preview-12-2025 from 23 Oct 2026</title>
-    <link>https://aidriftline.com/models/deep-research-pro-preview-12-2025/</link>
-    <guid isPermaLink="false">driftline:google|2026-10-23|earliest|deep-research-preview-04-2026|</guid>
-    <description>Google lists 23 October 2026 as the earliest shutdown date. The models can be switched off from that day on.
-Models: deep-research-pro-preview-12-2025
-Replacement: deep-research-preview-04-2026
-Source: https://ai.google.dev/gemini-api/docs/deprecations
-Details: https://aidriftline.com/models/deep-research-pro-preview-12-2025/
-Check your code: npx -y @aidriftline/driftline .</description>
-  </item>
-  <item>
-    <title>OpenAI retires gpt-image-1 on 23 Oct 2026</title>
-    <link>https://aidriftline.com/models/gpt-image-1/</link>
-    <guid isPermaLink="false">driftline:openai|2026-10-23|exact|gpt-image-2.5-sunburst|</guid>
-    <description>OpenAI shuts these models down on 23 October 2026. Calls to them fail after that.
-Models: gpt-image-1
-Replacement: gpt-image-2.5-sunburst
-Source: https://developers.openai.com/api/docs/deprecations
-Details: https://aidriftline.com/models/gpt-image-1/
-Check your code: npx -y @aidriftline/driftline .</description>
-  </item>
-  <item>
     <title>Google routes gemini-embedding-2-preview to gemini-embedding-2 from 6 Nov 2026</title>
     <link>https://aidriftline.com/models/gemini-embedding-2-preview/</link>
     <guid isPermaLink="false">driftline:google|2026-11-06|exact|gemini-embedding-2|routes</guid>
