@@ -1,0 +1,28 @@
+{
+ "order": 6,
+ "title": "Where Driftline shows retiring models: annotations, the job summary and one self-updating issue",
+ "short": "Where Driftline shows retiring models",
+ "description": "The Driftline GitHub Action reports retired and retiring AI models as annotations on the exact line, a job summary and an optional issue that updates and closes itself. What each one contains and how to keep private prompts out.",
+ "tags": ["ai", "githubactions", "devops", "opensource"],
+ "blocks": [
+  { "p": "Driftline's GitHub Action reports what it finds in three places: annotations on the exact file and line, a report in the job summary, and, if you turn it on, one issue that updates itself. This is what each one contains, and which settings control what is shown.", "answer": true },
+  { "h2": "Annotations on the line" },
+  { "p": "Every retired or retiring model gets an annotation on the file and line where the ID appears, so it shows up in the pull request next to the code. Driftline annotates the 50 most urgent ones. The rest are in the report." },
+  { "h2": "The job summary" },
+  { "p": "The job summary has the full report: every model reference found, its date and its replacement. When you have a Pro license and a prompt file, it also holds the drift test results, with each prompt marked same, changed or broken." },
+  { "p": "In a public repository, job summaries are public. If your prompts contain private data, set `show-answers: false` and the answers stay out of the summary:" },
+  { "code": "- uses: AI-Driftline/driftline@v0\n  with:\n    show-answers: false" },
+  { "h2": "One issue that keeps itself current" },
+  { "p": "Set `create-issue: true` and Driftline opens one issue labeled `driftline`. Each run updates it, and it closes itself once nothing is left to fix. Model answers are never put in the issue. The workflow needs the `issues: write` permission." },
+  { "code": "permissions:\n  contents: read\n  issues: write\nsteps:\n  - uses: actions/checkout@v4\n  - uses: AI-Driftline/driftline@v0\n    with:\n      create-issue: true" },
+  { "h2": "What fails the build" },
+  { "p": "Three settings decide when the job turns red:" },
+  { "ul": [
+   "`fail-on` takes `retired` (the default), `at-risk` or `never`.",
+   "`warn-days` sets what counts as retiring soon. The default is 90, and `0` turns it off.",
+   "Mentions in Markdown and text files, such as a changelog, are reported as notices and never fail the build."
+  ] },
+  { "p": "A good first run is `fail-on: never`: read the report, then tighten it. The same report is available without CI, with `npx -y @aidriftline/driftline .`, and it exits with code 1 when code uses a retired model." },
+  { "p": "The scan is free. [Add the Action](/#install), or read the [full list of inputs](https://github.com/AI-Driftline/driftline#inputs)." }
+ ]
+}

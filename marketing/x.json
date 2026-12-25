@@ -98,5 +98,57 @@
  {
   "id": "retire-whisper-1",
   "text": "On 26 Feb 2027 OpenAI retires whisper-1 and the gpt-4o transcribe models. OpenAI names gpt-transcribe for recorded files and gpt-live-transcribe for live audio.\n\nWord timestamps and subtitles work differently, so check them.\naidriftline.com/models/whisper-1/"
+ },
+ {
+  "id": "feature-issue",
+  "text": "Want one place to track retiring models? Set create-issue: true in the Action.\n\nDriftline opens a single issue labeled driftline, updates it on every run and closes it once nothing is left to fix. Model answers are never put in the issue.\ngithub.com/AI-Driftline/driftline"
+ },
+ {
+  "id": "tip-show-answers",
+  "text": "Running Driftline drift tests in a public repository? Job summaries there are public too.\n\nIf your prompts contain private data, set show-answers: false. The answers are left out of the summary.\ngithub.com/AI-Driftline/driftline"
+ },
+ {
+  "id": "feature-annotations",
+  "text": "Driftline marks retired and retiring models on the exact file and line, right in the pull request. The 50 most urgent get an annotation, and the full list is in the job summary.\n\nTry it on your repo, no key needed:\nnpx -y @aidriftline/driftline ."
+ },
+ {
+  "id": "numbers-30-tracked",
+  "text": "{retiring30} of the {total} model IDs Driftline tracks retire in the next 30 days.\n\nYour agent can ask the same question through the MCP server, with the upcoming_retirements tool:\nclaude mcp add driftline -- npx -y @aidriftline/driftline mcp"
+ },
+ {
+  "id": "retire-gpt-realtime",
+  "text": "On 20 Jan 2027 OpenAI retires gpt-realtime, gpt-realtime-mini, gpt-audio and gpt-audio-mini, plus their dated versions and the gpt-4o names. OpenAI names gpt-realtime-2.1, gpt-realtime-2.1-mini and gpt-audio-1.5.\n\naidriftline.com/models/gpt-realtime/"
+ },
+ {
+  "id": "tip-azure-version",
+  "text": "Calling Azure OpenAI? Azure sets its own retirement date for each model version.\n\nDriftline reads version: '2024-08-06' from Bicep and Terraform deployments, never api_version. Without one, it shows the earliest date and lists the others.\naidriftline.com/models/azure/"
+ },
+ {
+  "id": "feature-notices",
+  "text": "A mention of a retired model in your README or changelog shouldn't break your build.\n\nDriftline reports model IDs in Markdown and text files as notices and never fails the job for them. Only IDs in code can.\nnpx -y @aidriftline/driftline ."
+ },
+ {
+  "id": "tip-pr-token",
+  "text": "Driftline's fix pull request opened, but your tests didn't run on it? That is GitHub's rule: pull requests opened with the default workflow token don't start other workflows.\n\nPass a personal access token as github-token and your checks will run.\ngithub.com/AI-Driftline/driftline"
+ },
+ {
+  "id": "feature-router-prefixes",
+  "text": "Model IDs rarely look the same twice. Driftline also reads openrouter/openai/gpt-4, vertex_ai/..., azure/... and groq/... prefixes, Bedrock IDs and ARNs, and Vertex's claude-...@20240620.\n\nThen it checks each one against the right provider's date.\nnpx -y @aidriftline/driftline ."
+ },
+ {
+  "id": "retire-gpt-image-2",
+  "text": "On 10 Feb 2027 OpenAI retires gpt-image-2 and gpt-image-2-2026-04-21. The replacement is gpt-image-2.6-sunburst, for editing precision, or gpt-image-2.6-flare, for fast everyday generation.\n\nSame Images API.\naidriftline.com/models/gpt-image-2/"
+ },
+ {
+  "id": "tip-activate-pro",
+  "text": "Activating Driftline Pro: run npx @aidriftline/driftline activate <your-key> inside one of your repositories. It prints a license code.\n\nSave that code as the secret DRIFTLINE_LICENSE_KEY, not the plain key. One key covers up to 3 GitHub accounts.\naidriftline.com/#install"
+ },
+ {
+  "id": "feature-chain",
+  "text": "What if the replacement a provider names is being retired too?\n\nDriftline follows the chain and points you to the model at the end of it, so you don't migrate twice.\nnpx -y @aidriftline/driftline ."
+ },
+ {
+  "id": "numbers-next-date",
+  "text": "Next fixed retirement: {next_id} on {next_date}, in {next_days} days. {retiring90} model IDs retire within 90 days in total.\n\nSee where the next one sits in your code:\nnpx -y @aidriftline/driftline ."
  }
 ]

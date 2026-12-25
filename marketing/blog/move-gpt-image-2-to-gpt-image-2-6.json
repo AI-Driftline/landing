@@ -1,0 +1,33 @@
+{
+ "order": 5,
+ "title": "Moving from gpt-image-2 to gpt-image-2.6 before 10 February 2027",
+ "short": "Moving from gpt-image-2 to gpt-image-2.6",
+ "description": "OpenAI retires gpt-image-2 and gpt-image-2-2026-04-21 on 10 February 2027. Its replacements are gpt-image-2.6-sunburst and gpt-image-2.6-flare on the same Images API. How to find the calls, choose one and check the images.",
+ "tags": ["ai", "openai", "llm", "devops"],
+ "blocks": [
+  { "p": "OpenAI retires `gpt-image-2` and `gpt-image-2-2026-04-21` on 10 February 2027, and calls to them fail after that. OpenAI's replacement is `gpt-image-2.6-sunburst`, with `gpt-image-2.6-flare` as the other option. Both use the same Images API, so the code change is small. The part that needs thought is choosing between them.", "answer": true },
+  { "h2": "1. Find every use of the old ID" },
+  { "p": "The ID can sit in code, config files, environment files and infrastructure templates. A scan lists each one with its file and line:" },
+  { "code": "npx -y @aidriftline/driftline ." },
+  { "p": "It needs no install and no key. Until 10 February the report shows the model as retiring, with the date and the replacement. The [gpt-image-2 model page](/models/gpt-image-2/) has the date and the source, and you can sign up there for an alert by email, Slack or webhook." },
+  { "h2": "2. Choose sunburst or flare" },
+  { "p": "OpenAI offers two replacements, and Driftline's migration notes repeat its description of each:" },
+  { "ul": [
+   "**`gpt-image-2.6-sunburst`** is for editing precision. Pick it if your app edits existing images or needs control over the result.",
+   "**`gpt-image-2.6-flare`** is for fast everyday generation. Pick it if your app creates images from a prompt and speed matters more."
+  ] },
+  { "p": "If your app does both, you can use a different model for each kind of call. Driftline lists sunburst as the replacement and flare as the alternative." },
+  { "h2": "3. Change the model name" },
+  { "p": "Driftline's migration rules treat this move as a rename, because the Images API stays the same. Preview the change first:" },
+  { "code": "npx -y @aidriftline/driftline fix --dry-run" },
+  { "p": "`fix` writes the replacement Driftline lists, which is sunburst. If a call should use flare, change that one by hand. OpenAI's own guide covers the details: [OpenAI image generation guide](https://developers.openai.com/api/docs/guides/image-generation)." },
+  { "h2": "4. Look at the images" },
+  { "p": "Driftline's drift test compares text answers, so it doesn't cover image models: they are scanned and reported, but not tested. Check the output yourself before the retirement date. Generate the images your app really asks for, with the old and the new model, and put them side by side." },
+  { "ul": [
+   "Use the 5 to 20 prompts your app sends most, not a single sample.",
+   "Keep the old ID in a config value until you are happy, so you can switch back before 10 February.",
+   "Check the pieces your users would notice first: text in the image, faces, product shots, image size."
+  ] },
+  { "p": "The same scan also works as a guard afterwards. Add the [GitHub Action](/#install) and it flags the next retiring model before it becomes a deadline." }
+ ]
+}
