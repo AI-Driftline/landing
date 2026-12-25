@@ -71,6 +71,12 @@
    "at": "2026-12-23T14:14:36.638Z",
    "tweet": "2135740864131482061",
    "text": "Driftline findings can sit in GitHub code scanning next to your other alerts.\n\nSet sarif-file in the Action and upload the file with github/codeql-action/upload-sarif. Free on public repositories.\ngithub.com/AI-Driftline/driftline"
+  },
+  {
+   "id": "how-many-prompts",
+   "at": "2026-12-25T18:56:53.725Z",
+   "tweet": "2136536679267873274",
+   "text": "How many prompts should you test before switching models? 5 to 20: the ones your app really sends.\n\nDriftline Pro makes two API calls per prompt on your own key, scores the difference, and fails hard when a JSON answer stops parsing.\naidriftline.com/#drift"
   }
  ],
  "blog": {
