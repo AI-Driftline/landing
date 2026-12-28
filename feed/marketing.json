@@ -77,6 +77,12 @@
    "at": "2026-12-25T18:56:53.725Z",
    "tweet": "2136536679267873274",
    "text": "How many prompts should you test before switching models? 5 to 20: the ones your app really sends.\n\nDriftline Pro makes two API calls per prompt on your own key, scores the difference, and fails hard when a JSON answer stops parsing.\naidriftline.com/#drift"
+  },
+  {
+   "id": "free-scan",
+   "at": "2026-12-28T22:54:50.260Z",
+   "tweet": "2137683722753241367",
+   "text": "Driftline's scan is free, with no account and no key: GitHub Action, CLI and MCP server.\n\n651 model IDs from 8 providers and 3 clouds, each with the replacement its provider recommends.\ngithub.com/AI-Driftline/driftline"
   }
  ],
  "blog": {
