@@ -9,20 +9,6 @@ X-WR-CALDESC:OpenAI\, Anthropic and Google model retirement dates from aidr
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:openai-2026-09-28-exact-gpt-5.6-terra-@aidriftline.com
-DTSTAMP:20261130T000000Z
-DTSTART;VALUE=DATE:20260928
-DTEND;VALUE=DATE:20260929
-SUMMARY:OpenAI retires babbage-002\, davinci-002 and 2 more
-DESCRIPTION:OpenAI shuts these models down on 28 September 2026. Calls to t
- hem fail after that.\nModels: babbage-002\, davinci-002\, gpt-3.5-turbo-11
- 06\, gpt-3.5-turbo-instruct\nReplacement: gpt-5.6-terra\nSource: https://d
- evelopers.openai.com/api/docs/deprecations\nDetails: https://aidriftline.c
- om/models/babbage-002/\nCheck your code: npx -y @aidriftline/driftline .
-URL:https://aidriftline.com/models/babbage-002/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:openai-2026-10-01-exact-@aidriftline.com
 DTSTAMP:20261130T000000Z
 DTSTART;VALUE=DATE:20261001
