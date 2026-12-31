@@ -9,19 +9,6 @@ X-WR-CALDESC:OpenAI\, Anthropic and Google model retirement dates from aidr
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:openai-2026-10-01-exact-@aidriftline.com
-DTSTAMP:20261130T000000Z
-DTSTART;VALUE=DATE:20261001
-DTEND;VALUE=DATE:20261002
-SUMMARY:OpenAI retires gpt-5.4-cyber
-DESCRIPTION:OpenAI shuts these models down on 1 October 2026. Calls to them
-  fail after that.\nModels: gpt-5.4-cyber\nSource: https://developers.opena
- i.com/api/docs/deprecations\nDetails: https://aidriftline.com/models/gpt-5
- .4-cyber/\nCheck your code: npx -y @aidriftline/driftline .
-URL:https://aidriftline.com/models/gpt-5.4-cyber/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:google-2026-10-05-earliest-antigravity-preview-09-2026-@aidriftline.com
 DTSTAMP:20261130T000000Z
 DTSTART;VALUE=DATE:20261005
