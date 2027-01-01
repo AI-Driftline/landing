@@ -89,6 +89,12 @@
    "at": "2026-12-30T19:51:32.186Z",
    "tweet": "2138362369549996382",
    "text": "Word overlap can't tell \"is eligible\" from \"is not eligible\".\n\nIn .driftline/prompts.yml, add must_include and must_not_include to a prompt. If the new model's answer fails a check, the prompt is marked broken.\ngithub.com/AI-Driftline/driftline#checks"
+  },
+  {
+   "id": "checks-same-fields",
+   "at": "2027-01-01T20:22:59.013Z",
+   "tweet": "2139095059014308086",
+   "text": "Your prompt returns JSON? Add same_fields: [status, total, customer.id].\n\nThose fields must keep the current model's value on the replacement, or the prompt is marked broken. Dots reach nested fields.\ngithub.com/AI-Driftline/driftline#checks"
   }
  ],
  "blog": {
